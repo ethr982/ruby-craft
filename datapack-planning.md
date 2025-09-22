@@ -22,6 +22,23 @@
 - armor statues
 - custom roleplay data
 - name formatting station
-- 
 
 # Planning
+## From Vanilla Tweaks
+- armored elytra
+- back ??
+- couldron concrete
+- couldron mud
+- double shulker shells
+- ender chest allways drops ?
+- fast leaf decay
+- glass allways drops ??
+- graves ??
+- homes ??
+- painting picker
+- silk touch budding amethyst
+- spawn ??
+- timber
+- tpa ?
+- villager workstation highlight
+- wandering trades announcements
